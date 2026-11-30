@@ -1,0 +1,32 @@
+NGUỒN MEDIA — demo15 "Bo mạch điện thoại ra đời trong 15 giây"
+==============================================================
+
+1) Ảnh nền mờ cảnh mở đầu (0–2s)
+   File:     public/bg/smt-line.jpg (600x400, dùng nguyên ảnh, chỉ làm mờ + tối khi hiển thị)
+   Tên gốc:  File:SMT-Bestueckung.jpg
+   Trang:    https://commons.wikimedia.org/wiki/File:SMT-Bestueckung.jpg
+   Tải từ:   https://upload.wikimedia.org/wikipedia/commons/a/a9/SMT-Bestueckung.jpg
+   Mô tả:    "SMT printed circuit boards assembly - SMD assembly and SMD soldering by means of
+             fully automated SMD assembly line. The reflow oven is DIMA Solano RO 510." (2011-07-14)
+   Tác giả:  ECD Electronic Components GmbH Dresden (User:Elektronik Dresden)
+   License:  CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+   Ghi công cần đặt trong mô tả video:
+     "Ảnh nền: ECD Electronic Components GmbH Dresden, Wikimedia Commons, CC BY-SA 3.0"
+   Lưu ý:    CC BY-SA yêu cầu ghi công + ghi license; ảnh đã bị chỉnh (mờ, tối, phóng to).
+
+2) Nhạc nền + hiệu ứng âm thanh (tách / whoosh / xèo / beep)
+   File:     public/audio/music.wav, tick.wav, whoosh.wav, sizzle.wav, beep.wav
+   Nguồn:    Tự tổng hợp bằng code (scripts/make-audio.mjs): sóng sine/saw/square + nhiễu trắng
+             qua bộ lọc. Không dùng sample hay bản ghi của bên thứ ba.
+   License:  Do project tự tạo — không phụ thuộc license ngoài.
+   Ghi chú:  Pixabay/Pexels không truy cập được từ môi trường render (bị chặn mạng / chống bot),
+             nên không dùng nguồn nào từ đó.
+
+3) Font chữ
+   Be Vietnam Pro (ExtraBold 800, Black 900) — gói npm @fontsource/be-vietnam-pro
+   Tác giả:  Lâm Bảo, Tony Le, ViệtAnh Nguyễn — https://github.com/bettergui/BeVietnamPro
+   License:  SIL Open Font License 1.1
+   Emoji 👉: Noto Color Emoji (Google), SIL Open Font License 1.1
+
+4) Đồ họa bo mạch, dao gạt, đầu hút, lò reflow, AOI
+   Vẽ hoàn toàn bằng code (SVG trong src/Board.tsx). Không dùng tài nguyên ngoài.

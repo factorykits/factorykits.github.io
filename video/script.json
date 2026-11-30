@@ -1,0 +1,172 @@
+{
+  "id": "demo15",
+  "title": "Bo mạch điện thoại ra đời trong 15 giây",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "bpm": 120,
+  "accent": "#00B5E2",
+  "background": {
+    "file": "bg/smt-line.jpg",
+    "note": "Ảnh thật dây chuyền SMT, làm mờ, chỉ dùng ở cảnh HOOK. Nguồn + license ghi trong sources.txt."
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook",
+      "seconds": 2,
+      "lines": [
+        {
+          "text": "500 linh kiện.",
+          "keywords": [
+            "500"
+          ]
+        },
+        {
+          "text": "20 giây.",
+          "keywords": [
+            "20",
+            "giây."
+          ]
+        },
+        {
+          "text": "Không ai chạm tay.",
+          "keywords": [
+            "Không",
+            "ai"
+          ]
+        }
+      ],
+      "visual": "Bắt đầu cận cảnh chip SoC trên bo đã hoàn thiện, zoom ra nhanh thành toàn bo. Nền là ảnh thật dây chuyền SMT làm mờ.",
+      "sfx": [
+        "whoosh@end"
+      ]
+    },
+    {
+      "id": "print",
+      "type": "print",
+      "step": 1,
+      "seconds": 2.5,
+      "lines": [
+        {
+          "text": "In kem hàn",
+          "keywords": [
+            "kem",
+            "hàn"
+          ]
+        }
+      ],
+      "visual": "Bo mạch xanh trống (pad vàng, đường mạch). Dao gạt quét từ trái sang phải, pad đi qua chuyển xám bạc.",
+      "sfx": [
+        "whoosh@end"
+      ]
+    },
+    {
+      "id": "place",
+      "type": "place",
+      "step": 2,
+      "seconds": 2.5,
+      "lines": [
+        {
+          "text": "Gắn linh kiện",
+          "keywords": [
+            "linh",
+            "kiện"
+          ]
+        }
+      ],
+      "visual": "Đầu hút hạ xuống đặt linh kiện liên tục, nhịp nhanh dần; camera rung nhẹ mỗi lần đặt.",
+      "sfx": [
+        "tick@each-placement",
+        "whoosh@end"
+      ]
+    },
+    {
+      "id": "reflow",
+      "type": "reflow",
+      "step": 3,
+      "seconds": 2.5,
+      "lines": [
+        {
+          "text": "Lò reflow",
+          "keywords": [
+            "reflow"
+          ]
+        }
+      ],
+      "visual": "Dải nhiệt xanh → cam → đỏ quét qua bo; kem hàn phía sau dải nhiệt chảy và sáng bóng lên.",
+      "sfx": [
+        "sizzle@start",
+        "whoosh@end"
+      ]
+    },
+    {
+      "id": "aoi",
+      "type": "aoi",
+      "step": 4,
+      "seconds": 2.5,
+      "lines": [
+        {
+          "text": "Camera bắt lỗi",
+          "keywords": [
+            "bắt",
+            "lỗi"
+          ]
+        }
+      ],
+      "visual": "Tia quét ngang từ trên xuống; khung xanh = OK quanh linh kiện. 1 khung đỏ nhấp nháy 'LỖI' rồi camera zoom vào.",
+      "defect": {
+        "label": "LỖI"
+      },
+      "sfx": [
+        "beep@defect"
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "seconds": 3,
+      "lines": [
+        {
+          "text": "Nhưng có 1 việc",
+          "keywords": [
+            "1",
+            "việc"
+          ]
+        },
+        {
+          "text": "máy chưa làm được…",
+          "keywords": [
+            "chưa"
+          ]
+        },
+        {
+          "text": "Phần 2 👉",
+          "keywords": [
+            "Phần",
+            "2"
+          ],
+          "delaySeconds": 1.0
+        }
+      ],
+      "visual": "Giữ khung zoom vào lỗi, làm tối nền; câu hỏi mở vòng lặp, rồi 'Phần 2 👉' bật lên.",
+      "sfx": [
+        "whoosh@start"
+      ]
+    }
+  ],
+  "thumbnail": {
+    "lines": [
+      {
+        "text": "CAMERA",
+        "keywords": []
+      },
+      {
+        "text": "BẮT LỖI!",
+        "keywords": [
+          "LỖI!"
+        ]
+      }
+    ]
+  }
+}

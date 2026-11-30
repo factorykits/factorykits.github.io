@@ -1,0 +1,20 @@
+{
+  "name": "smt-shorts",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "audio": "node scripts/make-audio.mjs",
+    "stills": "node scripts/stills.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.0",
+    "@remotion/cli": "^4.0.547",
+    "@remotion/media": "^4.0.547",
+    "@types/react": "^19.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^7.0.2"
+  }
+}
